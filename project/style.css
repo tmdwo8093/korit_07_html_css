@@ -1,0 +1,87 @@
+/* 전체 페이지 기본 스타일 */
+body {
+  font-family: 'Noto Sans KR', sans-serif;
+  background-color: #f4f4f9; /* 배경색 */
+  color: #333; /* 기본 글자색 */
+  margin: 0;
+  padding: 20px;
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  background-color: #fff; /* 콘텐츠 영역 배경 */
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ========== 색상 변수 (이 부분을 아래 테마로 교체!) ========== */
+:root {
+  --main-title-color: #2c3e50;      /* 메인 제목 색상 */
+  --subtitle-color: #7f8c8d;        /* 서브 제목/텍스트 색상 */
+  --accent-color: #007bff;          /* 링크 및 포인트 색상 */
+  --skill-bg-color: #eaf2ff;        /* 스킬 태그 배경색 */
+  --skill-text-color: #0056b3;      /* 스킬 태그 글자색 */
+}
+/* ========================================================== */
+
+header {
+  text-align: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 20px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 2.5em;
+  color: var(--main-title-color);
+  margin: 0;
+}
+
+header p {
+  font-size: 1.1em;
+  color: var(--subtitle-color);
+}
+
+h2 {
+  font-size: 1.8em;
+  color: var(--main-title-color);
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+a {
+  color: var(--accent-color);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.skill-list, .contact-list {
+  list-style: none;
+  padding: 0;
+}
+
+.skill-list li {
+  background-color: var(--skill-bg-color);
+  color: var(--skill-text-color);
+  display: inline-block;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 5px;
+  font-weight: 700;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  font-size: 0.9em;
+  color: #95a5a6;
+}
